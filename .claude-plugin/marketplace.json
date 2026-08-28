@@ -1,0 +1,34 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "operator-cmo",
+  "description": "Operator CMO: a marketing system for Claude Code where the plan is a versioned file and nothing ships without citing it.",
+  "owner": {
+    "name": "Wojciech Luszczynski",
+    "url": "https://wojciech.io"
+  },
+  "plugins": [
+    {
+      "name": "operator-cmo",
+      "description": "An AI marketing team that has to show its plan. Eight skills in three layers: decide, do, learn. Execution skills refuse to run without a positioning and quarter decision file, and every asset carries the decision it came from.",
+      "author": {
+        "name": "Wojciech Luszczynski",
+        "url": "https://wojciech.io"
+      },
+      "category": "marketing",
+      "source": "./plugins/operator-cmo",
+      "homepage": "https://wojciech.io/insights/ai-cmo-claude-skills-marketing-system/",
+      "license": "MIT",
+      "keywords": [
+        "marketing",
+        "cmo",
+        "gtm",
+        "positioning",
+        "content",
+        "outbound",
+        "seo",
+        "aeo",
+        "growth"
+      ]
+    }
+  ]
+}

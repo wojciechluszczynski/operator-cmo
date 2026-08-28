@@ -1,0 +1,13 @@
+{
+  "name": "operator-cmo",
+  "version": "0.1.0",
+  "description": "An AI marketing team that has to show its plan. Eight skills in three layers: decide, do, learn. Execution skills refuse to run without a decision file, and every asset carries the decision it came from.",
+  "author": {
+    "name": "Wojciech Luszczynski",
+    "url": "https://wojciech.io"
+  },
+  "homepage": "https://wojciech.io/insights/ai-cmo-claude-skills-marketing-system/",
+  "repository": "https://github.com/wojciechluszczynski/operator-cmo",
+  "license": "MIT",
+  "keywords": ["marketing", "cmo", "gtm", "positioning", "content", "outbound", "seo", "aeo", "growth"]
+}
