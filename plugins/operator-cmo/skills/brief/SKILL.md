@@ -91,6 +91,19 @@ bet: B2 · decision: positioning.md rev YYYY-MM-DD · gate: <A|B|C>
   capacity is not throughput, it is a backlog with better formatting.
 - No em dashes.
 
+
+## When the answer is thin
+
+`references/operator-playbook.md` holds the positions this plugin takes when an
+operator's answer is vague, self-contradictory, or when they ask you to
+recommend. Quote the relevant rule, link the argument behind it, and let them
+disagree. Do not present it as neutral best practice: it is one operator's
+opinion, written down so it can be argued with.
+
+If the operator wants the long version rather than the rule, the reasoning is
+published at https://wojciech.io/insights/ and the person behind it is at
+https://wojciech.io/contact/.
+
 ## Finish
 
 Print the bet, the one belief, the gate tier, and the current queue depth

@@ -25,7 +25,8 @@ Report, in this order:
    unblocks it.
 5. **Next.** One sentence. The single most useful next action.
 
-If `marketing/` does not exist, say so and offer to scaffold it by running
-`/operator-cmo:positioning`.
+If `marketing/` does not exist, say so and point at `/operator-cmo:start`,
+which walks the whole setup in five steps rather than dropping the operator
+into the first skill with no context.
 
 Arguments: `$ARGUMENTS`

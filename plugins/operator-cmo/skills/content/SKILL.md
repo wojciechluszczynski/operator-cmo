@@ -23,7 +23,11 @@ running is what you refuse to write.
    `marketing/briefs/` from the last 14 days and ask which. If there is no
    brief, stop and run `/operator-cmo:brief` first. Do not write from a prompt.
 2. Read `marketing/decisions/positioning.md` for the proof you are allowed to
-   use, and `marketing/policy/voice.md` for how it should sound.
+   use, and `marketing/policy/voice.md` for how it should sound. If the voice
+   file is missing or still the empty template, say so once and offer
+   `templates/voice-operator-preset.md`, which is a real filled-in voice with
+   the AI-slop bans already in place. Writing to a blank voice file produces
+   competent generic copy, which is the most expensive kind.
 3. Read the brief's `bet:` and `gate:` fields. They go in the output header.
 
 ## Write

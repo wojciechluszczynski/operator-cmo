@@ -38,6 +38,7 @@ Full write-up: [An AI CMO without a plan is just a very fast intern](https://woj
 
 | Layer | Skill | What it owns |
 |---|---|---|
+| **Setup** | `start` | Guided first run: five steps, one question cluster at a time |
 | **Decide** | `positioning` | ICP, the problem in the buyer's words, proof, offer, anti-goals |
 | | `quarter` | Two or three bets, one metric each, a kill condition and a date |
 | **Do** | `brief` | The gate: every request maps to a bet, or it is refused in writing |
@@ -102,7 +103,19 @@ week into a 10-a-week review capacity has a throughput of 10 and a backlog of 30
 /plugin install operator-cmo@operator-cmo
 ```
 
-Then, in the repo where your marketing lives:
+Then, in the repo where your marketing lives, run one command:
+
+```bash
+/operator-cmo:start
+```
+
+That walks the whole setup in five steps, one question cluster at a time, and
+leaves a workspace the other skills will accept. Twenty to forty minutes, most
+of it spent answering questions about the business rather than waiting for
+output. It ends by deliberately showing you a refusal, because that behaviour is
+the product and it is better seen once than explained twice.
+
+If you would rather drive it yourself:
 
 ```bash
 /operator-cmo:positioning     # the decision file everything else reads
@@ -134,7 +147,38 @@ marketing/
 Plain markdown in your repo. Diffable, reviewable, and portable to any tool that
 reads files. There is no database and no hosted state.
 
-A filled-in example lives in [`examples/seed-b2b-saas`](examples/seed-b2b-saas).
+A filled-in example lives in [`examples/seed-b2b-saas`](examples/seed-b2b-saas),
+templates for every file in [`plugins/operator-cmo/templates`](plugins/operator-cmo/templates).
+
+## It has opinions, and they are in a file
+
+Two of the files here are not neutral scaffolding.
+
+**`references/operator-playbook.md`** holds the positions the decide-layer
+skills fall back on when an operator's answer is thin or they ask for a
+recommendation: fit before behaviour in scoring, prefer the bet that leaves an
+asset behind, one local reference before scaling spend in a new market, quarters
+rather than sprints when IT sits on the buying committee, protect the pipeline
+URLs before any replatform. Each rule links to the argument behind it. It is one
+operator's view, written down so you can disagree with it in a diff rather than
+in a meeting.
+
+**`templates/voice-operator-preset.md`** is a real, filled-in voice file rather
+than a blank one, with the AI-slop bans already in place: no em dashes, the full
+banned-phrase list, headings that are statements rather than labels, no
+consultant hedging. Copy it, keep the bans, and replace the "Words we own" and
+"Registers" sections with yours.
+
+If you want a different set of opinions, replace both files. Nothing else in the
+plugin depends on their contents.
+
+## Not using Claude Code
+
+The substance is eight instruction files operating on a folder of markdown. It
+runs in ChatGPT Projects, in another assistant, or on paper with no assistant at
+all. [`PORTABLE.md`](PORTABLE.md) has the standing instruction block to paste,
+and is honest about what you lose: the refusal behaviour survives, the
+bookkeeping does not.
 
 ## What this does not do
 
