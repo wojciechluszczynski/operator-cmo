@@ -197,7 +197,7 @@ The seven-layer idea is [Ignacio Prieto's](https://www.linkedin.com/posts/ignaci
 This is a different answer to the question his commenters asked, not a
 replacement for his work.
 
-Built by [Wojciech Łuszczyński](https://wojciech.io), AI-native revenue
+Built by [Wojciech Luszczynski](https://wojciech.io), AI-native revenue
 operator. If you want the reasoning rather than the repo, the article is
 [here](https://wojciech.io/insights/ai-cmo-claude-skills-marketing-system/).
 
